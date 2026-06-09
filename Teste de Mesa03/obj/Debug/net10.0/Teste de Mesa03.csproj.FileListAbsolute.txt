@@ -1,0 +1,14 @@
+C:\Users\samuelcarvalho\source\repos\Teste de Mesa03\Teste de Mesa03\obj\Debug\net10.0\Teste de Mesa03.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\samuelcarvalho\source\repos\Teste de Mesa03\Teste de Mesa03\obj\Debug\net10.0\Teste de Mesa03.AssemblyInfoInputs.cache
+C:\Users\samuelcarvalho\source\repos\Teste de Mesa03\Teste de Mesa03\obj\Debug\net10.0\Teste de Mesa03.AssemblyInfo.cs
+C:\Users\samuelcarvalho\source\repos\Teste de Mesa03\Teste de Mesa03\obj\Debug\net10.0\Teste de Mesa03.csproj.CoreCompileInputs.cache
+C:\Users\samuelcarvalho\source\repos\Teste de Mesa03\Teste de Mesa03\bin\Debug\net10.0\Teste de Mesa03.exe
+C:\Users\samuelcarvalho\source\repos\Teste de Mesa03\Teste de Mesa03\bin\Debug\net10.0\Teste de Mesa03.deps.json
+C:\Users\samuelcarvalho\source\repos\Teste de Mesa03\Teste de Mesa03\bin\Debug\net10.0\Teste de Mesa03.runtimeconfig.json
+C:\Users\samuelcarvalho\source\repos\Teste de Mesa03\Teste de Mesa03\bin\Debug\net10.0\Teste de Mesa03.dll
+C:\Users\samuelcarvalho\source\repos\Teste de Mesa03\Teste de Mesa03\bin\Debug\net10.0\Teste de Mesa03.pdb
+C:\Users\samuelcarvalho\source\repos\Teste de Mesa03\Teste de Mesa03\obj\Debug\net10.0\Teste de Mesa03.dll
+C:\Users\samuelcarvalho\source\repos\Teste de Mesa03\Teste de Mesa03\obj\Debug\net10.0\refint\Teste de Mesa03.dll
+C:\Users\samuelcarvalho\source\repos\Teste de Mesa03\Teste de Mesa03\obj\Debug\net10.0\Teste de Mesa03.pdb
+C:\Users\samuelcarvalho\source\repos\Teste de Mesa03\Teste de Mesa03\obj\Debug\net10.0\Teste de Mesa03.genruntimeconfig.cache
+C:\Users\samuelcarvalho\source\repos\Teste de Mesa03\Teste de Mesa03\obj\Debug\net10.0\ref\Teste de Mesa03.dll
